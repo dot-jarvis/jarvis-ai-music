@@ -1,0 +1,90 @@
+[
+  {
+    "source": "LICENSE",
+    "commit": "bc09e0745c69c73bd6c3112122031e4963ce3876",
+    "blob": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "size": 6555,
+    "local": "LICENSE",
+    "license": "CC0-1.0"
+  },
+  {
+    "source": "Presets/Watsyn/Ocarina.xpf",
+    "commit": "bc09e0745c69c73bd6c3112122031e4963ce3876",
+    "blob": "827ed4306ba4af96952a143d573a06937262e13a",
+    "size": 7442,
+    "local": "Ocarina.xpf",
+    "license": "CC0-1.0"
+  },
+  {
+    "source": "Presets/Monstro/Princess.xpf",
+    "commit": "bc09e0745c69c73bd6c3112122031e4963ce3876",
+    "blob": "e1800cf7c4280870a16ecd858df0aaeea119a7fe",
+    "size": 5949,
+    "local": "Princess.xpf",
+    "license": "CC0-1.0"
+  },
+  {
+    "source": "Presets/Monstro/Radio Reese.xpf",
+    "commit": "bc09e0745c69c73bd6c3112122031e4963ce3876",
+    "blob": "c3c5bbbb962f86156d3707fd4df4e1d4e8353094",
+    "size": 3652,
+    "local": "Radio Reese.xpf",
+    "license": "CC0-1.0"
+  },
+  {
+    "source": "Presets/Monstro/FM Pad.xpf",
+    "commit": "bc09e0745c69c73bd6c3112122031e4963ce3876",
+    "blob": "c0dea51bc384fa41354c27db6e1ecf76dbcd9215",
+    "size": 3994,
+    "local": "FM Pad.xpf",
+    "license": "CC0-1.0"
+  },
+  {
+    "source": "Samples/Sample library/Drums/Kicks/Dry Kick 4.flac",
+    "commit": "bc09e0745c69c73bd6c3112122031e4963ce3876",
+    "blob": "7d0fe7cf847a423f7dd781af8c86743e26b382a8",
+    "size": 28211,
+    "local": "Dry Kick 4.flac",
+    "license": "CC0-1.0"
+  },
+  {
+    "source": "Samples/Sample library/Drums/Snares/Acoustic Snare 5.flac",
+    "commit": "bc09e0745c69c73bd6c3112122031e4963ce3876",
+    "blob": "27dfd49f9081f0d8be4deaf75930bb0843fc5d42",
+    "size": 45857,
+    "local": "Acoustic Snare 5.flac",
+    "license": "CC0-1.0"
+  },
+  {
+    "source": "Samples/Sample library/Drums/Claps/Clap Perc.flac",
+    "commit": "bc09e0745c69c73bd6c3112122031e4963ce3876",
+    "blob": "38b8990456ba6ee4bf5db223e3a36d56ebb7703a",
+    "size": 20002,
+    "local": "Clap Perc.flac",
+    "license": "CC0-1.0"
+  },
+  {
+    "source": "Samples/Sample library/Drums/Hi-hats/Jazz CHH 1.flac",
+    "commit": "bc09e0745c69c73bd6c3112122031e4963ce3876",
+    "blob": "337fedb0a0ba05e24879dbfc020f5ad4d8960a9d",
+    "size": 97118,
+    "local": "Jazz CHH 1.flac",
+    "license": "CC0-1.0"
+  },
+  {
+    "source": "Samples/Sample library/Drums/Hi-hats/OHH 6.flac",
+    "commit": "bc09e0745c69c73bd6c3112122031e4963ce3876",
+    "blob": "b7f9159d356d8dc2a5325498b2bc745e64899359",
+    "size": 98258,
+    "local": "OHH 6.flac",
+    "license": "CC0-1.0"
+  },
+  {
+    "source": "Samples/Sample library/Drums/Crashes/Crash 3.flac",
+    "commit": "bc09e0745c69c73bd6c3112122031e4963ce3876",
+    "blob": "371d6eb8095443931ef6f48ffd27aa0b88181150",
+    "size": 154435,
+    "local": "Crash 3.flac",
+    "license": "CC0-1.0"
+  }
+]
