@@ -1,0 +1,74 @@
+[
+  {
+    "source": "LICENSE",
+    "commit": "bc09e0745c69c73bd6c3112122031e4963ce3876",
+    "blob": "670154e3538863b2d9891fd5483160fbdfc89164",
+    "size": 6555,
+    "local": "LICENSE",
+    "license": "CC0-1.0"
+  },
+  {
+    "source": "Presets/Monstro/FM Pad.xpf",
+    "commit": "bc09e0745c69c73bd6c3112122031e4963ce3876",
+    "blob": "c0dea51bc384fa41354c27db6e1ecf76dbcd9215",
+    "size": 3994,
+    "local": "FM Pad.xpf",
+    "license": "CC0-1.0"
+  },
+  {
+    "source": "Presets/Monstro/Old Saw.xpf",
+    "commit": "bc09e0745c69c73bd6c3112122031e4963ce3876",
+    "blob": "a70dd3aa8dea2850d43f9aa7429e9db333a58f07",
+    "size": 3620,
+    "local": "Old Saw.xpf",
+    "license": "CC0-1.0"
+  },
+  {
+    "source": "Presets/Watsyn/Discovery.xpf",
+    "commit": "bc09e0745c69c73bd6c3112122031e4963ce3876",
+    "blob": "b088a19ded97a67c9a3d7fc97309f7338bc5cb72",
+    "size": 7076,
+    "local": "Discovery.xpf",
+    "license": "CC0-1.0"
+  },
+  {
+    "source": "Samples/Sample library/Drums/Kicks/House Kick 3.flac",
+    "commit": "bc09e0745c69c73bd6c3112122031e4963ce3876",
+    "blob": "66e13ab0989034d77c71c699fca97ba60a18d037",
+    "size": 11780,
+    "local": "House Kick 3.flac",
+    "license": "CC0-1.0"
+  },
+  {
+    "source": "Samples/Sample library/Drums/Claps/Layered Clap 2.flac",
+    "commit": "bc09e0745c69c73bd6c3112122031e4963ce3876",
+    "blob": "7abfeff21588164fe27380489027dcb64452a659",
+    "size": 101773,
+    "local": "Layered Clap 2.flac",
+    "license": "CC0-1.0"
+  },
+  {
+    "source": "Samples/Sample library/Drums/Hi-hats/CHH 7.flac",
+    "commit": "bc09e0745c69c73bd6c3112122031e4963ce3876",
+    "blob": "f26407bd525932a7b309b0c924efc62c6f4e145c",
+    "size": 18752,
+    "local": "CHH 7.flac",
+    "license": "CC0-1.0"
+  },
+  {
+    "source": "Samples/Sample library/Drums/Hi-hats/OHH 3.flac",
+    "commit": "bc09e0745c69c73bd6c3112122031e4963ce3876",
+    "blob": "9cd744601307fae3cef4349ce351cc06e650e5c2",
+    "size": 108064,
+    "local": "OHH 3.flac",
+    "license": "CC0-1.0"
+  },
+  {
+    "source": "Samples/Sample library/Drums/Crashes/Crash 3.flac",
+    "commit": "bc09e0745c69c73bd6c3112122031e4963ce3876",
+    "blob": "371d6eb8095443931ef6f48ffd27aa0b88181150",
+    "size": 154435,
+    "local": "Crash 3.flac",
+    "license": "CC0-1.0"
+  }
+]
