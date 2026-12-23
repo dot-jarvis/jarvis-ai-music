@@ -1,0 +1,16 @@
+**/build/
+**/cc0/
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.aif
+*.aiff
+*.m4a
+*.mp4
+*.mkv
+*.wma
+*.aac
+*.log
+*.err
+.env
